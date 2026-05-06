@@ -58,7 +58,10 @@ known-first-party = ["hn_lake"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/**/*.py" = ["B011"]
-"dags/**/*.py" = ["E402"]
+# Airflow DAGs deliberately ignore import-organisation rules — the import
+# patterns required for DAG discovery + plugin compatibility don't match
+# isort defaults, and trying to satisfy both ends in fights with the formatter.
+"dags/**/*.py" = ["E402", "I001"]
 
 [tool.black]
 line-length = 100
