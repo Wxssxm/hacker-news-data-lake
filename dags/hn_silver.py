@@ -11,10 +11,10 @@ import os
 from datetime import datetime, timedelta
 from pathlib import Path
 
+from airflow import DAG
 from airflow.operators.python import PythonOperator
 from airflow.sensors.external_task import ExternalTaskSensor
 
-from airflow import DAG
 from hn_lake.silver import bronze_to_silver
 
 

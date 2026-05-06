@@ -10,9 +10,9 @@ import os
 from datetime import datetime, timedelta
 from pathlib import Path
 
+from airflow import DAG
 from airflow.operators.python import PythonOperator
 
-from airflow import DAG
 from hn_lake.bronze import land_bronze
 
 
