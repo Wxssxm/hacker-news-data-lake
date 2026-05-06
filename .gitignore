@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# venv
+.venv/
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Project
+.env
+*.log
+
+# Lake outputs (gitignored)
+data/bronze/
+data/silver/
+data/gold/
+
+# Airflow runtime artifacts
+airflow/logs/
+airflow/airflow.db
+airflow/airflow.cfg
+airflow/webserver_config.py
+*.pid
+
+# MinIO data
+minio-data/
+
+# Build
+dist/
+build/
