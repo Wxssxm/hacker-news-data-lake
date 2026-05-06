@@ -53,6 +53,9 @@ target-version = "py311"
 select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
 ignore = ["E501"]
 
+[tool.ruff.lint.isort]
+known-first-party = ["hn_lake"]
+
 [tool.ruff.lint.per-file-ignores]
 "tests/**/*.py" = ["B011"]
 "dags/**/*.py" = ["E402"]
